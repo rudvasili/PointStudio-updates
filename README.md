@@ -22,10 +22,10 @@
 ### Почему Point Studio
 
 - **Предсказуемые результаты.** Расчёты сверены с точными значениями на телах известной формы.
-- **Надёжность.** Автосохранение и восстановление после сбоя, отмена до 50 шагов, Esc прерывает долгую команду (кроме сохранения и экспорта, чтобы файл не остался недописанным).
+- **Надёжность.** Автосохранение и восстановление после сбоя, отмена до 50 шагов.
 - **Скорость.** Плавная работа с большими облаками, тяжёлые расчёты на всех ядрах процессора.
 - **Понятный интерфейс.** Лента команд с подсказками, тёмная тема, русский и английский язык, подробное руководство на обоих языках.
-- **Всё в одном установщике.** Ничего дополнительно ставить не нужно. Обновления приходят с цифровой подписью, без неё файл не примут.
+- **Всё в одном установщике.** Ничего дополнительно ставить не нужно. Обновления с цифровой подписью.
 - **Метрическая и имперская системы,** углы в градусах, ГМС, гонах и радианах.
 
 ### Требования
@@ -63,10 +63,10 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 ### Why Point Studio
 
 - **Predictable results.** Calculations are checked against exact values on bodies of known shape.
-- **Reliability.** Autosave and crash recovery, up to 50 undo steps, Esc stops a long command (except saving and export, so that no file is left unfinished).
+- **Reliability.** Autosave and crash recovery, up to 50 undo steps.
 - **Speed.** Smooth work with large clouds, heavy calculations on all processor cores.
 - **Clear interface.** Ribbon with tooltips, dark theme, Russian and English, a detailed manual in both languages.
-- **Everything in one installer.** Nothing else to install. Updates are digitally signed and rejected without a valid signature.
+- **Everything in one installer.** Nothing else to install. Digitally signed updates.
 - **Metric and imperial units;** angles in degrees, DMS, gons and radians.
 
 ### Requirements
