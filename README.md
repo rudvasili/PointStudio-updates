@@ -26,6 +26,7 @@
 - **Скорость.** Плавная работа с большими облаками, тяжёлые расчёты на всех ядрах процессора.
 - **Понятный интерфейс.** Лента команд с подсказками, тёмная тема, русский и английский язык, подробное руководство на обоих языках.
 - **Всё в одном установщике.** Ничего дополнительно ставить не нужно. Обновления с цифровой подписью.
+- **Своевременные обновления.** Найденные ошибки быстро исправляются, обновление приходит прямо в программу.
 - **Метрическая и имперская системы,** углы в градусах, ГМС, гонах и радианах.
 
 ### Требования
@@ -67,6 +68,7 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 - **Speed.** Smooth work with large clouds, heavy calculations on all processor cores.
 - **Clear interface.** Ribbon with tooltips, dark theme, Russian and English, a detailed manual in both languages.
 - **Everything in one installer.** Nothing else to install. Digitally signed updates.
+- **Timely updates.** Bugs are fixed promptly, and the update arrives right in the program.
 - **Metric and imperial units;** angles in degrees, DMS, gons and radians.
 
 ### Requirements
