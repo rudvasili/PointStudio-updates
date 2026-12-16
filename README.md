@@ -4,7 +4,7 @@
 
 ## Русский
 
-**Point Studio 2026** — программа для Windows для обработки облаков точек лазерного сканирования и аэрофотосъёмки: от загрузки и очистки до объёмов, сечений, поверхностей, анализа отклонений и готового отчёта. Работает полностью на вашем компьютере, без облачных сервисов и без подключения к интернету.
+**Point Studio 2026** — программа для обработки облаков точек лазерного сканирования и аэрофотосъёмки: от загрузки и очистки до объёмов, сечений, поверхностей, анализа отклонений и готового отчёта. Работает полностью на вашем компьютере, без облачных сервисов и без подключения к интернету.
 
 ### Ключевые возможности
 
@@ -45,7 +45,7 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 
 ## English
 
-**Point Studio 2026** is a Windows program for point clouds from laser scanning and drone surveys: from import and cleaning to volumes, sections, surfaces, deviation analysis and a finished report. Everything runs on your own computer, with no cloud services and no internet connection needed.
+**Point Studio 2026** is a program for point clouds from laser scanning and drone surveys: from import and cleaning to volumes, sections, surfaces, deviation analysis and a finished report. Everything runs on your own computer, with no cloud services and no internet connection needed.
 
 ### Key features
 
