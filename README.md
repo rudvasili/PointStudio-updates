@@ -34,7 +34,7 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 
 ### Лицензия
 
-30 дней бесплатно со всеми функциями. Затем лицензия на один компьютер — 399 $: код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, свяжитесь с автором.
+30 дней бесплатно со всеми функциями. Затем лицензия на один компьютер — 399 $: код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, напишите автору: rudometkinvasili@gmail.com
 
 ---
 
@@ -70,4 +70,4 @@ Windows 10 (version 1809 or later) or Windows 11, 64-bit; a graphics card with O
 
 ### Licence
 
-30-day free trial with all features. Then a licence per computer — US$399: the activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, contact the author.
+30-day free trial with all features. Then a licence per computer — US$399: the activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, e-mail the author: rudometkinvasili@gmail.com
