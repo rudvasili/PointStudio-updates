@@ -34,7 +34,12 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 
 ### Лицензия
 
-30 дней бесплатно со всеми функциями. Затем бессрочная лицензия на один компьютер — 399 $: код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, напишите автору: rudometkinvasili@gmail.com или в WhatsApp [+374 91 524303](https://wa.me/37491524303)
+30 дней бесплатно со всеми функциями. Затем на выбор:
+
+- **Бессрочная лицензия** на один компьютер — **399 $**. Обновления и техподдержка бессрочно.
+- **Подписка на год** на один компьютер — **99 $**. Программа, обновления и техподдержка работают, пока действует подписка; для продления нужен новый код.
+
+Код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, напишите автору: rudometkinvasili@gmail.com или в WhatsApp [+374 91 524303](https://wa.me/37491524303)
 
 ---
 
@@ -70,4 +75,9 @@ Windows 10 (version 1809 or later) or Windows 11, 64-bit; a graphics card with O
 
 ### Licence
 
-30-day free trial with all features. Then a perpetual licence per computer — US$399: the activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, contact the author: rudometkinvasili@gmail.com or WhatsApp [+374 91 524303](https://wa.me/37491524303)
+30-day free trial with all features. Then choose:
+
+- **Perpetual licence** for one computer — **US$399**. Updates and support with no time limit.
+- **One-year subscription** for one computer — **US$99**. The program, updates and support work while the subscription is active; renewal needs a new code.
+
+The activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, contact the author: rudometkinvasili@gmail.com or WhatsApp [+374 91 524303](https://wa.me/37491524303)
