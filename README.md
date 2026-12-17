@@ -40,7 +40,7 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 - **Бессрочная лицензия** на один компьютер — **399 $**. Обновления и техподдержка бесплатно.
 - **Подписка на год** на один компьютер — **99 $**. Программа, обновления и техподдержка работают, пока действует подписка.
 
-Код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, напишите автору: rudometkinvasili@gmail.com или в WhatsApp [+374 91 524303](https://wa.me/37491524303)
+Код активации выдаётся по номеру компьютера, работает без интернета. Способы оплаты сейчас настраиваются; чтобы купить, напишите автору: rudometkinvasili@gmail.com
 
 ---
 
@@ -82,4 +82,4 @@ Windows 10 (version 1809 or later) or Windows 11, 64-bit; a graphics card with O
 - **Perpetual licence** for one computer — **US$399**. Free updates and support.
 - **One-year subscription** for one computer — **US$99**. The program, updates and support work while the subscription is active.
 
-The activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, contact the author: rudometkinvasili@gmail.com or WhatsApp [+374 91 524303](https://wa.me/37491524303)
+The activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, e-mail the author: rudometkinvasili@gmail.com
