@@ -79,7 +79,7 @@ Windows 10 (version 1809 or later) or Windows 11, 64-bit; a graphics card with O
 
 30-day free trial with all features. Then choose:
 
-- **Perpetual licence** for one computer — **US$399**. Free updates and support.
-- **One-year subscription** for one computer — **US$99**. The program, updates and support work while the subscription is active.
+- **Perpetual licence** for one computer — **US$999**. Free updates and support.
+- **One-year subscription** for one computer — **US$199**. The program, updates and support work while the subscription is active.
 
 The activation code is issued for the computer's ID and works offline. Payment options are being set up; to buy, e-mail the author: rudometkinvasili@gmail.com
