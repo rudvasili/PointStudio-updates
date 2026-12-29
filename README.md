@@ -4,12 +4,13 @@
 
 ## Русский
 
-**Point Studio 2026** — программа для обработки облаков точек лазерного сканирования и аэрофотосъёмки: от загрузки и очистки до объёмов, сечений, поверхностей, анализа отклонений и готового отчёта. Работает полностью на вашем компьютере, без облачных сервисов и без подключения к интернету.
+**Point Studio 2026** — программа для обработки облаков точек лазерного сканирования и аэрофотосъёмки: от загрузки и очистки до объёмов, сечений, поверхностей, планов помещений, анализа отклонений и готового отчёта. Работает полностью на вашем компьютере, без облачных сервисов и без подключения к интернету.
 
 ### Ключевые возможности
 
 - **Облака точек.** Импорт LAS/LAZ, E57, PTS, XYZ/TXT, PLY, точек и полилиний DXF. Облака в десятки миллионов точек вращаются плавно. Затенение по глубине (EDL) делает рельеф и формы объёмными даже без цвета.
 - **Очистка и классификация.** Лимит-бокс, ластик, удаление шума, ручная и автоматическая классификация: земля, растительность, здания, люди, машины, камни, асфальт. Классы из файла LAS сохраняются.
+- **План помещения.** Построение плана по облаку точек, в том числе с ручных сканеров: стены, двери, окна, проёмы и мебель находятся автоматически, всё можно поправить вручную. Площади и размеры помещений, печать в PDF в точном масштабе, экспорт в DXF по слоям.
 - **Система координат и привязка.** Привязка по маркам и каталогу координат, регистрация облаков по парам точек, плоскостей и сфер и уточнение ICP.
 - **Объёмы.** Отвалы и склады, выемка и насыпь относительно уровня, проекта или второй съёмки, быстрый объём, объём между облаками. Объёмы облаков LAS/LAZ больше 20 млн точек считаются по всем точкам файла.
 - **Сечения и линии.** Горизонтальные, вертикальные, радиальные и проектные сечения, профили с пикетажем, линии излома, полилинии с правкой вершин, экспорт в DXF.
@@ -46,12 +47,13 @@ Windows 10 (версия 1809 или новее) или Windows 11, 64 бита;
 
 ## English
 
-**Point Studio 2026** is a program for point clouds from laser scanning and drone surveys: from import and cleaning to volumes, sections, surfaces, deviation analysis and a finished report. Everything runs on your own computer, with no cloud services and no internet connection needed.
+**Point Studio 2026** is a program for point clouds from laser scanning and drone surveys: from import and cleaning to volumes, sections, surfaces, floor plans, deviation analysis and a finished report. Everything runs on your own computer, with no cloud services and no internet connection needed.
 
 ### Key features
 
 - **Point clouds.** Import LAS/LAZ, E57, PTS, XYZ/TXT, PLY, DXF points and polylines. Clouds of tens of millions of points rotate smoothly. Eye-dome lighting (EDL) shows relief and shapes clearly, even without colour.
 - **Cleaning and classification.** Limit box, eraser, noise removal, manual and automatic classification: ground, vegetation, buildings, people, vehicles, rocks, asphalt. Classes from LAS files are kept.
+- **Floor plans.** Plans of rooms from point clouds, including handheld scans: walls, doors, windows, openings and furniture are found automatically, and everything can be corrected by hand. Room areas and dimensions, PDF printing to an exact scale, layered DXF export.
 - **Coordinate systems and registration.** Georeferencing by targets and a coordinate catalogue, cloud registration by point, plane and sphere pairs, ICP refinement.
 - **Volumes.** Stockpiles, cut and fill against a level, a design or a second survey, quick volume, volume between clouds. Volumes of LAS/LAZ clouds over 20 million points use every point of the file.
 - **Sections and lines.** Horizontal, vertical, radial and design sections, profiles with stationing, breaklines, editable polylines, DXF export.
